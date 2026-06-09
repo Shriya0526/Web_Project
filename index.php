@@ -623,7 +623,7 @@
           About <span style="color:#00ff99;">Haven IT Hub</span>
         </h2>
         <p style="color:#ddd; font-size:1.05rem; line-height:1.8; margin-bottom:1.5rem;">
-          Founded by <strong style="color:#00ff99;">Lilesh Purushottam Nimkar</strong>, Haven IT Hub is a trusted IT service provider delivering complete networking, security, and infrastructure solutions for businesses, offices, schools, and organizations.
+          Founded by <strong style="color:#00ff99;">XYZ</strong>, Haven IT Hub is a trusted IT service provider delivering complete networking, security, and infrastructure solutions for businesses, offices, schools, and organizations.
         </p>
         <ul style="list-style:none; padding:0;">
           <li class="feature-item" style="color:#ddd; padding-left:0;">
@@ -657,7 +657,7 @@
         </ul>
 
         <p style="color:#00ff99; font-weight:600; margin-top:1.5rem; padding:15px; background:rgba(0,255,153,0.1); border-radius:10px; border-left:4px solid #00ff99;">
-          With Operation Head <strong>Shriya Dixit</strong> , Networking Head <strong>MD Nafees</strong> , Technical Head <strong>Syed Abdul Hameed</strong> , we ensure seamless IT operations and long-lasting business trust.
+          With Operation Head <strong>Shriya Nitin Dixit</strong> , Networking Head <strong></strong> , Technical Head <strong></strong> , we ensure seamless IT operations and long-lasting business trust.
         </p>
       </div>
     </div>
@@ -2819,7 +2819,7 @@
   <a href="get-amc-quote.php" class="cta-btn btn btn-success btn-lg mx-2 mb-3" style="padding:15px 40px; font-size:1.2rem; border-radius:30px; position:relative; z-index:1;">
     <i class="fas fa-clipboard-list" style="margin-right:10px;"></i>Get AMC Quote
   </a>
-  <a href="https://wa.me/917666349952?text=Hi, I need AMC Plan details" target="_blank" class="cta-btn btn btn-outline-success btn-lg mx-2 mb-3" style="padding:15px 40px; font-size:1.2rem; border-radius:30px; position:relative; z-index:1; border-width:2px;">
+  <a href="https://wa.me/91XXXXXXXXXX?text=Hi, I need AMC Plan details" target="_blank" class="cta-btn btn btn-outline-success btn-lg mx-2 mb-3" style="padding:15px 40px; font-size:1.2rem; border-radius:30px; position:relative; z-index:1; border-width:2px;">
     <i class="fab fa-whatsapp" style="margin-right:10px;"></i>WhatsApp Now
   </a>
 </div>
@@ -3755,7 +3755,7 @@
           <div class="row g-4 justify-content-center row-cols-1 row-cols-md-2 row-cols-lg-4">
 
             <!-- Team Member 1: Lilesh -->
-            <div class="col">
+            <!-- <div class="col">
               <a href="users/profile1.php" style="text-decoration:none;color:inherit;display:block;">
                 <div class="team-card card h-100 shadow border-0 text-center" style="background:#1e1e1e;padding:30px;border-radius:20px;position:relative;min-height:400px;">
                   <div class="team-img-wrapper" style="margin:0 auto 1.5rem;">
@@ -3777,7 +3777,7 @@
                   </div>
                 </div>
               </a>
-            </div>
+            </div> -->
 
             <!-- Team Member 2: Shriya -->
             <div class="col">
@@ -3805,7 +3805,7 @@
             </div>
 
             <!-- Team Member 3: Nafees -->
-            <div class="col">
+            <!-- <div class="col">
               <a href="users/profile3.php" style="text-decoration:none;color:inherit;display:block;">
                 <div class="team-card card h-100 shadow border-0 text-center" style="background:#1e1e1e;padding:30px;border-radius:20px;position:relative;min-height:400px;border-color:rgba(255,0,110,0.1);">
                   <div class="team-img-wrapper" style="margin:0 auto 1.5rem;">
@@ -3827,10 +3827,10 @@
                   </div>
                 </div>
               </a>
-            </div>
+            </div> -->
 
             <!-- Team Member 4: Hameed  -->
-            <div class="col">
+            <!-- <div class="col">
               <a href="users/profile4.php" style="text-decoration:none;color:inherit;display:block;">
                 <div class="team-card card h-100 shadow border-0 text-center" style="background:#111b1c;padding:30px;border-radius:20px;position:relative;min-height:400px;border-color:rgba(0,255,195,0.45);">
                   <div class="team-img-wrapper" style="margin:0 auto 1.5rem;position:relative;">
@@ -3852,7 +3852,7 @@
                   </div>
                 </div>
               </a>
-            </div>
+            </div> -->
 
           </div>
 
