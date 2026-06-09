@@ -1,0 +1,32 @@
+[
+{
+  "author": "Community",
+  "message": "🟣 FBI ALERT: Scammers are posing as banks to steal logins — causing $262M in losses this year.\n\nNow they’re using AI to create fake Black Friday sites and ads that look real.\n\nThey trick people into handing over passwords and money.",
+  "date": "2025-11-26 10:04:00",
+  "image": "/assets/Images/news/News5.jpeg"
+},
+{
+  "author": "Community",
+  "message": "🟥 State-linked hackers are hijacking Signal, WhatsApp, and Telegram accounts using spyware disguised as real apps — some use zero-click bugs on iPhones and Androids.\n\nTargets include diplomats and officials across the U.S., Europe, and the Middle East.",
+  "date": "2025-11-26 13:25:00",
+  "image": "/assets/Images/news/News2.jpeg"
+},
+{
+  "author": "Community",
+  "message": "Hackers Hijack Blender 3D Assets to Deploy StealC V2 Data-Stealing Malware\n\nCybersecurity researchers have disclosed details of a new campaign that has leveraged Blender Foundation files to deliver an information stealer known as StealC V2.\n\n\"This ongoing operation, active for at least six months, involves implanting malicious .blend files on platforms like CGTrader,\" Morphisec researcher Shmuel Uzan said in a report shared with Hacker News.\n\n\"Users unknowingly download these 3D model files, which are designed to execute embedded Python scripts upon opening in Blender -- a free, open-source 3D creation suite.\"",
+  "date": "2025-11-26 17:03:00",
+  "image": "/assets/Images/news/News3.jpeg"
+},
+{
+  "author": "Community",
+  "message": "🟣 Hackers built fake adult sites that show a fake Windows update.\n\nIt tells you to copy and paste a “fix” — but that command secretly installs up to 8 programs that steal passwords and data.\n\nResearchers call it JackFix, part of the ClickFix trend now behind nearly half of all breaches.",
+  "date": "2025-11-26 20:14:00",
+  "image": "/assets/Images/news/News4.jpeg"
+},
+{
+  "author": "Community",
+  "message": "🟣 Hackers found a new way to phish — through browser notifications.\n\nA new tool called Matrix Push C2 lets attackers send fake alerts that look like real ones from PayPal, Netflix, or TikTok.\n\nNo downloads. No malware file. Just one click — and your data’s theirs.",
+  "date": "2025-11-26 12:42:00",
+  "image": "/assets/Images/news/News1.jpeg"
+}
+]

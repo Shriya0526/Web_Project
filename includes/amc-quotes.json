@@ -1,0 +1,65 @@
+[
+    {
+        "selectedServices": [
+            {
+                "service": "networking",
+                "category": "Networking & Server Support",
+                "name": "Networking & Server Support"
+            }
+        ],
+        "formData": {
+            "companyName": "xyz",
+            "industryType": "IT",
+            "employeeCount": "1-10",
+            "workstations": "6",
+            "servers": "4",
+            "contactName": "SHRIYA NITIN DIXIT",
+            "contactEmail": "shriyadixit56@gmail.com",
+            "contactPhone": "+919561507269",
+            "requirements": ""
+        },
+        "pricing": {
+            "categories": 1,
+            "pricePerCategory": "12,500",
+            "subtotal": "12,500",
+            "gst": "2,250",
+            "total": "14,750"
+        },
+        "referenceNumber": "AMC-1761992943278",
+        "submitted_at": "2025-11-01 10:29:03"
+    },
+    {
+        "selectedServices": [
+            {
+                "service": "hardware",
+                "category": "Hardware & AMC Services",
+                "name": "Hardware & AMC Services"
+            },
+            {
+                "service": "it-support",
+                "category": "IT Support & Maintenance",
+                "name": "IT Support & Maintenance"
+            }
+        ],
+        "formData": {
+            "companyName": "xyz",
+            "industryType": "Healthcare",
+            "employeeCount": "201-500",
+            "workstations": "345",
+            "servers": "456",
+            "contactName": "lkjhgfd",
+            "contactEmail": "shriyadixit56@gmail.com",
+            "contactPhone": "09561507269",
+            "requirements": ""
+        },
+        "pricing": {
+            "categories": 2,
+            "pricePerCategory": "12,500",
+            "subtotal": "25,000",
+            "gst": "4,500",
+            "total": "29,500"
+        },
+        "referenceNumber": "AMC-1764930279649",
+        "submitted_at": "2025-12-05 10:24:39"
+    }
+]
